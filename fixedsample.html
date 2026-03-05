@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Enrollment Form</title>
+
+<style>
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background: linear-gradient(135deg,#3a7bd5,#00d2ff);
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+}
+
+.container{
+width:800px;
+background:white;
+border-radius:10px;
+padding:25px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+.section{
+margin-top:20px;
+font-weight:bold;
+color:#0b5f6a;
+border-bottom:2px solid #eee;
+padding-bottom:5px;
+}
+
+.form-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+margin-top:10px;
+}
+
+.full{
+grid-column:span 2;
+}
+
+label{
+font-size:14px;
+display:block;
+margin-bottom:3px;
+}
+
+input,select,textarea{
+width:100%;
+padding:6px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+textarea{
+height:45px;
+}
+
+.credentials{
+margin-top:10px;
+}
+
+.buttons{
+margin-top:20px;
+text-align:center;
+}
+
+button{
+padding:8px 15px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.submit{
+background:#00bcd4;
+color:white;
+}
+
+.clear{
+background:#ff3b3b;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>College Enrollment Form</h2>
+
+<div class="section">PERSONAL INFORMATION</div>
+
+<div class="form-grid">
+
+<div>
+<label>Full Name</label>
+<input type="text">
+</div>
+
+<div>
+<label>Middle Name</label>
+<input type="text">
+</div>
+
+<div>
+<label>Last Name</label>
+<input type="text">
+</div>
+
+<div>
+<label>Birthday</label>
+<input type="date">
+</div>
+
+<div class="full">
+<label>Birthplace</label>
+<textarea></textarea>
+</div>
+
+<div>
+<label>Year Level</label>
+<select>
+<option>Select Year Level</option>
+<option>1st Year</option>
+<option>2nd Year</option>
+<option>3rd Year</option>
+<option>4th Year</option>
+</select>
+</div>
+
+<div>
+<label>Course</label>
+<select>
+<option>Select Course</option>
+<option>ACT</option>
+<option>BSOA</option>
+<option>ENTREP</option>
+<option>HM</option>
+<option>CT</option>
+</select>
+</div>
+
+<div>
+<label>Sex</label><br>
+<input type="radio" name="sex"> Male
+<input type="radio" name="sex"> Female
+</div>
+
+<div>
+<label>Civil Status</label>
+<select>
+<option>Single</option>
+<option>Married</option>
+</select>
+</div>
+
+</div>
+
+<div class="section">CONTACT INFORMATION</div>
+
+<div class="form-grid">
+
+<div>
+<label>Region</label>
+<input type="text">
+</div>
+
+<div>
+<label>Province</label>
+<input type="text">
+</div>
+
+<div>
+<label>City</label>
+<input type="text">
+</div>
+
+<div>
+<label>Barangay</label>
+<input type="text">
+</div>
+
+<div class="full">
+<label>House Number / Street</label>
+<input type="text">
+</div>
+
+<div class="full">
+<label>Contact Number</label>
+<input type="text">
+</div>
+
+</div>
+
+<div class="section">CREDENTIALS</div>
+
+<div class="credentials">
+<input type="checkbox"> Form-138 (High School Card)<br>
+<input type="checkbox"> Form-137<br>
+<input type="checkbox"> Birth Certificate<br>
+<input type="checkbox"> Good Moral Certificate<br>
+<input type="checkbox"> Certificate of Transfer Credential<br>
+<input type="checkbox"> Transcript of Records<br>
+<input type="checkbox"> Summer Permit / Permit to Cross Enroll<br>
+<input type="checkbox"> Picture<br>
+<input type="checkbox"> PSA / NSO
+</div>
+
+<div class="buttons">
+<button class="submit">Submit</button>
+<button class="clear" type="reset">Clear</button>
+</div>
+
+</div>
+
+</body>
+</html>
